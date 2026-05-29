@@ -1,0 +1,6 @@
+{
+  "name": "ProEncode",
+  "description": "Professional video compression and transcoding utility with Apple ProRes support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
